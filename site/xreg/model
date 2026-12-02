@@ -409,6 +409,11 @@
             "xregurl": {
               "name": "xregurl",
               "type": "url"
+            },
+            "documenturl": {
+              "name": "documenturl",
+              "type": "string",
+              "readonly": true
             }
           },
           "resourceattributes": {
