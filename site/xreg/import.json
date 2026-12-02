@@ -1,7 +1,7 @@
 {
   "specversion": "1.0-rc4",
-  "createdat": "2026-12-02T00:43:40.29666868Z",
-  "modifiedat": "2026-12-02T00:43:40.353437429Z",
+  "createdat": "2026-12-02T13:56:29.368645687Z",
+  "modifiedat": "2026-12-02T13:56:29.669905752Z",
   "capabilities": {
     "available": {
       ".xregistry": {
@@ -148,8 +148,8 @@
       "self": "#/categories/ai",
       "xid": "/categories/ai",
       "epoch": 1,
-      "createdat": "2026-12-02T00:43:40.315917162Z",
-      "modifiedat": "2026-12-02T00:43:40.315917162Z",
+      "createdat": "2026-12-02T13:56:29.625685409Z",
+      "modifiedat": "2026-12-02T13:56:29.625685409Z",
 
       "registries": {},
       "registriesurl": "#/categories/ai/registries",
@@ -160,8 +160,8 @@
       "self": "#/categories/dev",
       "xid": "/categories/dev",
       "epoch": 2,
-      "createdat": "2026-12-02T00:43:40.325957447Z",
-      "modifiedat": "2026-12-02T00:43:40.34329633Z",
+      "createdat": "2026-12-02T13:56:29.636984473Z",
+      "modifiedat": "2026-12-02T13:56:29.658943779Z",
 
       "registries": {
         "xreg-bridge": {
@@ -174,8 +174,8 @@
             "self": "#/categories/dev/registries/xreg-bridge/meta",
             "xid": "/categories/dev/registries/xreg-bridge/meta",
             "epoch": 1,
-            "createdat": "2026-12-02T00:43:40.34329633Z",
-            "modifiedat": "2026-12-02T00:43:40.34329633Z",
+            "createdat": "2026-12-02T13:56:29.658943779Z",
+            "modifiedat": "2026-12-02T13:56:29.658943779Z",
             "readonly": false,
 
             "defaultversionid": "1",
@@ -192,8 +192,8 @@
               "xid": "/categories/dev/registries/xreg-bridge/versions/1",
               "epoch": 1,
               "isdefault": true,
-              "createdat": "2026-12-02T00:43:40.34329633Z",
-              "modifiedat": "2026-12-02T00:43:40.34329633Z",
+              "createdat": "2026-12-02T13:56:29.658943779Z",
+              "modifiedat": "2026-12-02T13:56:29.658943779Z",
               "ancestorid": "1",
               "xregurl": "https://xregistry-pkg-registries-prod.redbeach-4fd4df68.westeurope.azurecontainerapps.io/registry"
             }
@@ -210,8 +210,8 @@
       "self": "#/categories/mcp",
       "xid": "/categories/mcp",
       "epoch": 1,
-      "createdat": "2026-12-02T00:43:40.334365912Z",
-      "modifiedat": "2026-12-02T00:43:40.334365912Z",
+      "createdat": "2026-12-02T13:56:29.647645143Z",
+      "modifiedat": "2026-12-02T13:56:29.647645143Z",
 
       "registries": {},
       "registriesurl": "#/categories/mcp/registries",
@@ -222,8 +222,8 @@
       "self": "#/categories/oci",
       "xid": "/categories/oci",
       "epoch": 1,
-      "createdat": "2026-12-02T00:43:40.353437429Z",
-      "modifiedat": "2026-12-02T00:43:40.353437429Z",
+      "createdat": "2026-12-02T13:56:29.669905752Z",
+      "modifiedat": "2026-12-02T13:56:29.669905752Z",
 
       "registries": {
         "dockerhub": {
@@ -236,8 +236,8 @@
             "self": "#/categories/oci/registries/dockerhub/meta",
             "xid": "/categories/oci/registries/dockerhub/meta",
             "epoch": 1,
-            "createdat": "2026-12-02T00:43:40.353437429Z",
-            "modifiedat": "2026-12-02T00:43:40.353437429Z",
+            "createdat": "2026-12-02T13:56:29.669905752Z",
+            "modifiedat": "2026-12-02T13:56:29.669905752Z",
             "readonly": false,
 
             "defaultversionid": "1",
@@ -254,8 +254,8 @@
               "xid": "/categories/oci/registries/dockerhub/versions/1",
               "epoch": 1,
               "isdefault": true,
-              "createdat": "2026-12-02T00:43:40.353437429Z",
-              "modifiedat": "2026-12-02T00:43:40.353437429Z",
+              "createdat": "2026-12-02T13:56:29.669905752Z",
+              "modifiedat": "2026-12-02T13:56:29.669905752Z",
               "ancestorid": "1",
               "weburl": "https://hub.docker.com"
             }
