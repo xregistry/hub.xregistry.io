@@ -412,7 +412,7 @@
             },
             "documenturl": {
               "name": "documenturl",
-              "type": "string",
+              "type": "url",
               "readonly": true
             }
           },
