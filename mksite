@@ -6,14 +6,14 @@ shopt -s expand_aliases
 export TMP=${RUNNER_TEMP:-/tmp}
 
 function clean() {
-    set +e
+    set +e +x
     rm -rf tmp-server
     rm -rf $TMP/tmp-xr
     rm -f ui.tar
-    docker rm -f xrserver
+    docker rm -f xrserver > /dev/null
 }
 
-trap clean EXIT
+trap 'set +ex ; clean' EXIT
 
 # Build the Hub (user-friendly) web part first
 ##############################################
@@ -93,8 +93,27 @@ xr create categories/mcp $SETTIMES
 
 xr create categories/dev/registries/xreg-bridge \
     --set xregurl=https://xregistry-pkg-registries-prod.redbeach-4fd4df68.westeurope.azurecontainerapps.io/registry $SETTIMES
+
+xr create categories/oci/registries/Amazon \
+    --set weburl=https://ecr.aws $SETTIMES
 xr create categories/oci/registries/dockerhub \
     --set weburl=https://hub.docker.com $SETTIMES
+xr create categories/oci/registries/MicrosoftAzure \
+    --set weburl=https://azurecr.io  $SETTIMES
+xr create categories/oci/registries/Microsoft \
+    --set weburl=https://mcr.microsoft.com $SETTIMES
+xr create categories/oci/registries/GitHub \
+    --set weburl=https://ghcr.io $SETTIMES
+xr create categories/oci/registries/GitLab \
+    --set weburl=https://gitlab.com $SETTIMES
+xr create categories/oci/registries/Google \
+    --set weburl=https://pkg.dev $SETTIMES
+xr create categories/oci/registries/Kubernetes \
+    --set weburl=https://registry.k8s.io $SETTIMES
+xr create categories/oci/registries/IBM \
+    --set weburl=https://icr.io $SETTIMES
+xr create categories/oci/registries/RedHat \
+    --set weburl=https://quay.io $SETTIMES
 
 echo "# Downloading the site files from the registry"
 xr download -c --md2html --all --import --nodiff=* \
