@@ -1,0 +1,13 @@
+{
+  "registryid": "RedHat",
+  "self": "https://hub.xregistry.io/xreg/categories/oci/registries/RedHat/meta",
+  "xid": "/categories/oci/registries/RedHat/meta",
+  "epoch": 1,
+  "createdat": "2000-01-01T12:00:00.00Z",
+  "modifiedat": "2000-01-01T12:00:00.00Z",
+  "readonly": false,
+
+  "defaultversionid": "1",
+  "defaultversionurl": "https://hub.xregistry.io/xreg/categories/oci/registries/RedHat/versions/1",
+  "defaultversionsticky": false
+}

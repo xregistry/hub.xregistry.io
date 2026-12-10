@@ -1,0 +1,17 @@
+{
+  "registryid": "Amazon",
+  "versionid": "1",
+  "self": "https://hub.xregistry.io/xreg/categories/oci/registries/Amazon",
+  "xid": "/categories/oci/registries/Amazon",
+  "epoch": 1,
+  "isdefault": true,
+  "createdat": "2000-01-01T12:00:00.00Z",
+  "modifiedat": "2000-01-01T12:00:00.00Z",
+  "ancestorid": "1",
+  "weburl": "https://ecr.aws",
+
+  "metaurl": "https://hub.xregistry.io/xreg/categories/oci/registries/Amazon/meta",
+
+  "versionsurl": "https://hub.xregistry.io/xreg/categories/oci/registries/Amazon/versions",
+  "versionscount": 1
+}

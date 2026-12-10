@@ -214,6 +214,43 @@
       "modifiedat": "2000-01-01T12:00:00.00Z",
 
       "registries": {
+        "Amazon": {
+          "registryid": "Amazon",
+          "self": "#/categories/oci/registries/Amazon",
+          "xid": "/categories/oci/registries/Amazon",
+
+          "meta": {
+            "registryid": "Amazon",
+            "self": "#/categories/oci/registries/Amazon/meta",
+            "xid": "/categories/oci/registries/Amazon/meta",
+            "epoch": 1,
+            "createdat": "2000-01-01T12:00:00.00Z",
+            "modifiedat": "2000-01-01T12:00:00.00Z",
+            "readonly": false,
+
+            "defaultversionid": "1",
+            "defaultversionurl": "#/categories/oci/registries/Amazon/versions/1",
+            "defaultversionsticky": false
+          },
+          "metaurl": "#/categories/oci/registries/Amazon/meta",
+
+          "versions": {
+            "1": {
+              "registryid": "Amazon",
+              "versionid": "1",
+              "self": "#/categories/oci/registries/Amazon/versions/1",
+              "xid": "/categories/oci/registries/Amazon/versions/1",
+              "epoch": 1,
+              "isdefault": true,
+              "createdat": "2000-01-01T12:00:00.00Z",
+              "modifiedat": "2000-01-01T12:00:00.00Z",
+              "ancestorid": "1",
+              "weburl": "https://ecr.aws"
+            }
+          },
+          "versionsurl": "#/categories/oci/registries/Amazon/versions",
+          "versionscount": 1
+        },
         "dockerhub": {
           "registryid": "dockerhub",
           "self": "#/categories/oci/registries/dockerhub",
@@ -250,10 +287,306 @@
           },
           "versionsurl": "#/categories/oci/registries/dockerhub/versions",
           "versionscount": 1
+        },
+        "GitHub": {
+          "registryid": "GitHub",
+          "self": "#/categories/oci/registries/GitHub",
+          "xid": "/categories/oci/registries/GitHub",
+
+          "meta": {
+            "registryid": "GitHub",
+            "self": "#/categories/oci/registries/GitHub/meta",
+            "xid": "/categories/oci/registries/GitHub/meta",
+            "epoch": 1,
+            "createdat": "2000-01-01T12:00:00.00Z",
+            "modifiedat": "2000-01-01T12:00:00.00Z",
+            "readonly": false,
+
+            "defaultversionid": "1",
+            "defaultversionurl": "#/categories/oci/registries/GitHub/versions/1",
+            "defaultversionsticky": false
+          },
+          "metaurl": "#/categories/oci/registries/GitHub/meta",
+
+          "versions": {
+            "1": {
+              "registryid": "GitHub",
+              "versionid": "1",
+              "self": "#/categories/oci/registries/GitHub/versions/1",
+              "xid": "/categories/oci/registries/GitHub/versions/1",
+              "epoch": 1,
+              "isdefault": true,
+              "createdat": "2000-01-01T12:00:00.00Z",
+              "modifiedat": "2000-01-01T12:00:00.00Z",
+              "ancestorid": "1",
+              "weburl": "https://ghcr.io"
+            }
+          },
+          "versionsurl": "#/categories/oci/registries/GitHub/versions",
+          "versionscount": 1
+        },
+        "GitLab": {
+          "registryid": "GitLab",
+          "self": "#/categories/oci/registries/GitLab",
+          "xid": "/categories/oci/registries/GitLab",
+
+          "meta": {
+            "registryid": "GitLab",
+            "self": "#/categories/oci/registries/GitLab/meta",
+            "xid": "/categories/oci/registries/GitLab/meta",
+            "epoch": 1,
+            "createdat": "2000-01-01T12:00:00.00Z",
+            "modifiedat": "2000-01-01T12:00:00.00Z",
+            "readonly": false,
+
+            "defaultversionid": "1",
+            "defaultversionurl": "#/categories/oci/registries/GitLab/versions/1",
+            "defaultversionsticky": false
+          },
+          "metaurl": "#/categories/oci/registries/GitLab/meta",
+
+          "versions": {
+            "1": {
+              "registryid": "GitLab",
+              "versionid": "1",
+              "self": "#/categories/oci/registries/GitLab/versions/1",
+              "xid": "/categories/oci/registries/GitLab/versions/1",
+              "epoch": 1,
+              "isdefault": true,
+              "createdat": "2000-01-01T12:00:00.00Z",
+              "modifiedat": "2000-01-01T12:00:00.00Z",
+              "ancestorid": "1",
+              "weburl": "https://gitlab.com"
+            }
+          },
+          "versionsurl": "#/categories/oci/registries/GitLab/versions",
+          "versionscount": 1
+        },
+        "Google": {
+          "registryid": "Google",
+          "self": "#/categories/oci/registries/Google",
+          "xid": "/categories/oci/registries/Google",
+
+          "meta": {
+            "registryid": "Google",
+            "self": "#/categories/oci/registries/Google/meta",
+            "xid": "/categories/oci/registries/Google/meta",
+            "epoch": 1,
+            "createdat": "2000-01-01T12:00:00.00Z",
+            "modifiedat": "2000-01-01T12:00:00.00Z",
+            "readonly": false,
+
+            "defaultversionid": "1",
+            "defaultversionurl": "#/categories/oci/registries/Google/versions/1",
+            "defaultversionsticky": false
+          },
+          "metaurl": "#/categories/oci/registries/Google/meta",
+
+          "versions": {
+            "1": {
+              "registryid": "Google",
+              "versionid": "1",
+              "self": "#/categories/oci/registries/Google/versions/1",
+              "xid": "/categories/oci/registries/Google/versions/1",
+              "epoch": 1,
+              "isdefault": true,
+              "createdat": "2000-01-01T12:00:00.00Z",
+              "modifiedat": "2000-01-01T12:00:00.00Z",
+              "ancestorid": "1",
+              "weburl": "https://pkg.dev"
+            }
+          },
+          "versionsurl": "#/categories/oci/registries/Google/versions",
+          "versionscount": 1
+        },
+        "IBM": {
+          "registryid": "IBM",
+          "self": "#/categories/oci/registries/IBM",
+          "xid": "/categories/oci/registries/IBM",
+
+          "meta": {
+            "registryid": "IBM",
+            "self": "#/categories/oci/registries/IBM/meta",
+            "xid": "/categories/oci/registries/IBM/meta",
+            "epoch": 1,
+            "createdat": "2000-01-01T12:00:00.00Z",
+            "modifiedat": "2000-01-01T12:00:00.00Z",
+            "readonly": false,
+
+            "defaultversionid": "1",
+            "defaultversionurl": "#/categories/oci/registries/IBM/versions/1",
+            "defaultversionsticky": false
+          },
+          "metaurl": "#/categories/oci/registries/IBM/meta",
+
+          "versions": {
+            "1": {
+              "registryid": "IBM",
+              "versionid": "1",
+              "self": "#/categories/oci/registries/IBM/versions/1",
+              "xid": "/categories/oci/registries/IBM/versions/1",
+              "epoch": 1,
+              "isdefault": true,
+              "createdat": "2000-01-01T12:00:00.00Z",
+              "modifiedat": "2000-01-01T12:00:00.00Z",
+              "ancestorid": "1",
+              "weburl": "https://icr.io"
+            }
+          },
+          "versionsurl": "#/categories/oci/registries/IBM/versions",
+          "versionscount": 1
+        },
+        "Kubernetes": {
+          "registryid": "Kubernetes",
+          "self": "#/categories/oci/registries/Kubernetes",
+          "xid": "/categories/oci/registries/Kubernetes",
+
+          "meta": {
+            "registryid": "Kubernetes",
+            "self": "#/categories/oci/registries/Kubernetes/meta",
+            "xid": "/categories/oci/registries/Kubernetes/meta",
+            "epoch": 1,
+            "createdat": "2000-01-01T12:00:00.00Z",
+            "modifiedat": "2000-01-01T12:00:00.00Z",
+            "readonly": false,
+
+            "defaultversionid": "1",
+            "defaultversionurl": "#/categories/oci/registries/Kubernetes/versions/1",
+            "defaultversionsticky": false
+          },
+          "metaurl": "#/categories/oci/registries/Kubernetes/meta",
+
+          "versions": {
+            "1": {
+              "registryid": "Kubernetes",
+              "versionid": "1",
+              "self": "#/categories/oci/registries/Kubernetes/versions/1",
+              "xid": "/categories/oci/registries/Kubernetes/versions/1",
+              "epoch": 1,
+              "isdefault": true,
+              "createdat": "2000-01-01T12:00:00.00Z",
+              "modifiedat": "2000-01-01T12:00:00.00Z",
+              "ancestorid": "1",
+              "weburl": "https://registry.k8s.io"
+            }
+          },
+          "versionsurl": "#/categories/oci/registries/Kubernetes/versions",
+          "versionscount": 1
+        },
+        "Microsoft": {
+          "registryid": "Microsoft",
+          "self": "#/categories/oci/registries/Microsoft",
+          "xid": "/categories/oci/registries/Microsoft",
+
+          "meta": {
+            "registryid": "Microsoft",
+            "self": "#/categories/oci/registries/Microsoft/meta",
+            "xid": "/categories/oci/registries/Microsoft/meta",
+            "epoch": 1,
+            "createdat": "2000-01-01T12:00:00.00Z",
+            "modifiedat": "2000-01-01T12:00:00.00Z",
+            "readonly": false,
+
+            "defaultversionid": "1",
+            "defaultversionurl": "#/categories/oci/registries/Microsoft/versions/1",
+            "defaultversionsticky": false
+          },
+          "metaurl": "#/categories/oci/registries/Microsoft/meta",
+
+          "versions": {
+            "1": {
+              "registryid": "Microsoft",
+              "versionid": "1",
+              "self": "#/categories/oci/registries/Microsoft/versions/1",
+              "xid": "/categories/oci/registries/Microsoft/versions/1",
+              "epoch": 1,
+              "isdefault": true,
+              "createdat": "2000-01-01T12:00:00.00Z",
+              "modifiedat": "2000-01-01T12:00:00.00Z",
+              "ancestorid": "1",
+              "weburl": "https://mcr.microsoft.com"
+            }
+          },
+          "versionsurl": "#/categories/oci/registries/Microsoft/versions",
+          "versionscount": 1
+        },
+        "MicrosoftAzure": {
+          "registryid": "MicrosoftAzure",
+          "self": "#/categories/oci/registries/MicrosoftAzure",
+          "xid": "/categories/oci/registries/MicrosoftAzure",
+
+          "meta": {
+            "registryid": "MicrosoftAzure",
+            "self": "#/categories/oci/registries/MicrosoftAzure/meta",
+            "xid": "/categories/oci/registries/MicrosoftAzure/meta",
+            "epoch": 1,
+            "createdat": "2000-01-01T12:00:00.00Z",
+            "modifiedat": "2000-01-01T12:00:00.00Z",
+            "readonly": false,
+
+            "defaultversionid": "1",
+            "defaultversionurl": "#/categories/oci/registries/MicrosoftAzure/versions/1",
+            "defaultversionsticky": false
+          },
+          "metaurl": "#/categories/oci/registries/MicrosoftAzure/meta",
+
+          "versions": {
+            "1": {
+              "registryid": "MicrosoftAzure",
+              "versionid": "1",
+              "self": "#/categories/oci/registries/MicrosoftAzure/versions/1",
+              "xid": "/categories/oci/registries/MicrosoftAzure/versions/1",
+              "epoch": 1,
+              "isdefault": true,
+              "createdat": "2000-01-01T12:00:00.00Z",
+              "modifiedat": "2000-01-01T12:00:00.00Z",
+              "ancestorid": "1",
+              "weburl": "https://azurecr.io"
+            }
+          },
+          "versionsurl": "#/categories/oci/registries/MicrosoftAzure/versions",
+          "versionscount": 1
+        },
+        "RedHat": {
+          "registryid": "RedHat",
+          "self": "#/categories/oci/registries/RedHat",
+          "xid": "/categories/oci/registries/RedHat",
+
+          "meta": {
+            "registryid": "RedHat",
+            "self": "#/categories/oci/registries/RedHat/meta",
+            "xid": "/categories/oci/registries/RedHat/meta",
+            "epoch": 1,
+            "createdat": "2000-01-01T12:00:00.00Z",
+            "modifiedat": "2000-01-01T12:00:00.00Z",
+            "readonly": false,
+
+            "defaultversionid": "1",
+            "defaultversionurl": "#/categories/oci/registries/RedHat/versions/1",
+            "defaultversionsticky": false
+          },
+          "metaurl": "#/categories/oci/registries/RedHat/meta",
+
+          "versions": {
+            "1": {
+              "registryid": "RedHat",
+              "versionid": "1",
+              "self": "#/categories/oci/registries/RedHat/versions/1",
+              "xid": "/categories/oci/registries/RedHat/versions/1",
+              "epoch": 1,
+              "isdefault": true,
+              "createdat": "2000-01-01T12:00:00.00Z",
+              "modifiedat": "2000-01-01T12:00:00.00Z",
+              "ancestorid": "1",
+              "weburl": "https://quay.io"
+            }
+          },
+          "versionsurl": "#/categories/oci/registries/RedHat/versions",
+          "versionscount": 1
         }
       },
       "registriesurl": "#/categories/oci/registries",
-      "registriescount": 1
+      "registriescount": 10
     }
   },
   "categoriesurl": "#/categories",

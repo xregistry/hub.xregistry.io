@@ -1,0 +1,17 @@
+{
+  "registryid": "GitHub",
+  "versionid": "1",
+  "self": "https://hub.xregistry.io/xreg/categories/oci/registries/GitHub",
+  "xid": "/categories/oci/registries/GitHub",
+  "epoch": 1,
+  "isdefault": true,
+  "createdat": "2000-01-01T12:00:00.00Z",
+  "modifiedat": "2000-01-01T12:00:00.00Z",
+  "ancestorid": "1",
+  "weburl": "https://ghcr.io",
+
+  "metaurl": "https://hub.xregistry.io/xreg/categories/oci/registries/GitHub/meta",
+
+  "versionsurl": "https://hub.xregistry.io/xreg/categories/oci/registries/GitHub/versions",
+  "versionscount": 1
+}
