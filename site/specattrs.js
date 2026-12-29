@@ -2,7 +2,7 @@
 // Source: common/shared_entity  |  Regenerate: make .sharedfiles
 // Generator: cmds/genspecattrs/main.go
 //
-var XREG_UI_COMMIT = "fbfabb82b122";
+var XREG_UI_COMMIT = "2cc815a1d6d2";
 
 // Spec-defined attributes per entity level.
 // Extensions: attrs NOT in this set, NOT <singular>id, NOT collection keys.
@@ -36,6 +36,7 @@ var LABEL_ATTRS = {
   compatibility: "Compatibility",
   compatibilityvalidated: "Compatibility Validated",
   compatibilityvalidatedreason: "Compatibility Validated Reason",
+  constraints: "Constraints",
   contenttype: "Content Type",
   createdat: "Created",
   defaultversionid: "Default Version ID",
