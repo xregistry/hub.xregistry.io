@@ -1,7 +1,7 @@
 {
   "specversion": "1.0-rc4",
-  "createdat": "2026-12-30T14:55:15.712664177Z",
-  "modifiedat": "2026-12-30T14:55:15.768687781Z",
+  "createdat": "2026-12-31T12:32:08.540983859Z",
+  "modifiedat": "2026-12-31T12:32:08.607229506Z",
   "capabilities": {
     "available": {
       ".xregistry": {
@@ -148,8 +148,8 @@
       "self": "#/categories/ai",
       "xid": "/categories/ai",
       "epoch": 1,
-      "createdat": "2026-12-30T14:55:15.731807686Z",
-      "modifiedat": "2026-12-30T14:55:15.731807686Z",
+      "createdat": "2026-12-31T12:32:08.563408777Z",
+      "modifiedat": "2026-12-31T12:32:08.563408777Z",
 
       "registries": {},
       "registriesurl": "#/categories/ai/registries",
@@ -160,8 +160,8 @@
       "self": "#/categories/dev",
       "xid": "/categories/dev",
       "epoch": 2,
-      "createdat": "2026-12-30T14:55:15.74118695Z",
-      "modifiedat": "2026-12-30T14:55:15.759472098Z",
+      "createdat": "2026-12-31T12:32:08.573378181Z",
+      "modifiedat": "2026-12-31T12:32:08.596204358Z",
 
       "registries": {
         "xreg-bridge": {
@@ -174,8 +174,8 @@
             "self": "#/categories/dev/registries/xreg-bridge/meta",
             "xid": "/categories/dev/registries/xreg-bridge/meta",
             "epoch": 1,
-            "createdat": "2026-12-30T14:55:15.759472098Z",
-            "modifiedat": "2026-12-30T14:55:15.759472098Z",
+            "createdat": "2026-12-31T12:32:08.596204358Z",
+            "modifiedat": "2026-12-31T12:32:08.596204358Z",
             "readonly": false,
 
             "defaultversionid": "1",
@@ -192,8 +192,8 @@
               "xid": "/categories/dev/registries/xreg-bridge/versions/1",
               "epoch": 1,
               "isdefault": true,
-              "createdat": "2026-12-30T14:55:15.759472098Z",
-              "modifiedat": "2026-12-30T14:55:15.759472098Z",
+              "createdat": "2026-12-31T12:32:08.596204358Z",
+              "modifiedat": "2026-12-31T12:32:08.596204358Z",
               "ancestorid": "1",
               "xregurl": "https://xregistry-pkg-registries-prod.redbeach-4fd4df68.westeurope.azurecontainerapps.io/registry"
             }
@@ -210,8 +210,8 @@
       "self": "#/categories/mcp",
       "xid": "/categories/mcp",
       "epoch": 1,
-      "createdat": "2026-12-30T14:55:15.750275365Z",
-      "modifiedat": "2026-12-30T14:55:15.750275365Z",
+      "createdat": "2026-12-31T12:32:08.583499499Z",
+      "modifiedat": "2026-12-31T12:32:08.583499499Z",
 
       "registries": {},
       "registriesurl": "#/categories/mcp/registries",
@@ -222,8 +222,8 @@
       "self": "#/categories/oci",
       "xid": "/categories/oci",
       "epoch": 10,
-      "createdat": "2026-12-30T14:55:15.768687781Z",
-      "modifiedat": "2026-12-30T14:55:15.843949211Z",
+      "createdat": "2026-12-31T12:32:08.607229506Z",
+      "modifiedat": "2026-12-31T12:32:08.702846878Z",
 
       "registries": {
         "Amazon": {
@@ -236,8 +236,8 @@
             "self": "#/categories/oci/registries/Amazon/meta",
             "xid": "/categories/oci/registries/Amazon/meta",
             "epoch": 1,
-            "createdat": "2026-12-30T14:55:15.768687781Z",
-            "modifiedat": "2026-12-30T14:55:15.768687781Z",
+            "createdat": "2026-12-31T12:32:08.607229506Z",
+            "modifiedat": "2026-12-31T12:32:08.607229506Z",
             "readonly": false,
 
             "defaultversionid": "1",
@@ -254,8 +254,8 @@
               "xid": "/categories/oci/registries/Amazon/versions/1",
               "epoch": 1,
               "isdefault": true,
-              "createdat": "2026-12-30T14:55:15.768687781Z",
-              "modifiedat": "2026-12-30T14:55:15.768687781Z",
+              "createdat": "2026-12-31T12:32:08.607229506Z",
+              "modifiedat": "2026-12-31T12:32:08.607229506Z",
               "ancestorid": "1",
               "weburl": "https://ecr.aws"
             }
@@ -273,8 +273,8 @@
             "self": "#/categories/oci/registries/dockerhub/meta",
             "xid": "/categories/oci/registries/dockerhub/meta",
             "epoch": 1,
-            "createdat": "2026-12-30T14:55:15.778163673Z",
-            "modifiedat": "2026-12-30T14:55:15.778163673Z",
+            "createdat": "2026-12-31T12:32:08.620707497Z",
+            "modifiedat": "2026-12-31T12:32:08.620707497Z",
             "readonly": false,
 
             "defaultversionid": "1",
@@ -291,8 +291,8 @@
               "xid": "/categories/oci/registries/dockerhub/versions/1",
               "epoch": 1,
               "isdefault": true,
-              "createdat": "2026-12-30T14:55:15.778163673Z",
-              "modifiedat": "2026-12-30T14:55:15.778163673Z",
+              "createdat": "2026-12-31T12:32:08.620707497Z",
+              "modifiedat": "2026-12-31T12:32:08.620707497Z",
               "ancestorid": "1",
               "weburl": "https://hub.docker.com"
             }
@@ -310,8 +310,8 @@
             "self": "#/categories/oci/registries/GitHub/meta",
             "xid": "/categories/oci/registries/GitHub/meta",
             "epoch": 1,
-            "createdat": "2026-12-30T14:55:15.804082072Z",
-            "modifiedat": "2026-12-30T14:55:15.804082072Z",
+            "createdat": "2026-12-31T12:32:08.652059336Z",
+            "modifiedat": "2026-12-31T12:32:08.652059336Z",
             "readonly": false,
 
             "defaultversionid": "1",
@@ -328,8 +328,8 @@
               "xid": "/categories/oci/registries/GitHub/versions/1",
               "epoch": 1,
               "isdefault": true,
-              "createdat": "2026-12-30T14:55:15.804082072Z",
-              "modifiedat": "2026-12-30T14:55:15.804082072Z",
+              "createdat": "2026-12-31T12:32:08.652059336Z",
+              "modifiedat": "2026-12-31T12:32:08.652059336Z",
               "ancestorid": "1",
               "weburl": "https://ghcr.io"
             }
@@ -347,8 +347,8 @@
             "self": "#/categories/oci/registries/GitLab/meta",
             "xid": "/categories/oci/registries/GitLab/meta",
             "epoch": 1,
-            "createdat": "2026-12-30T14:55:15.812355153Z",
-            "modifiedat": "2026-12-30T14:55:15.812355153Z",
+            "createdat": "2026-12-31T12:32:08.661915948Z",
+            "modifiedat": "2026-12-31T12:32:08.661915948Z",
             "readonly": false,
 
             "defaultversionid": "1",
@@ -365,8 +365,8 @@
               "xid": "/categories/oci/registries/GitLab/versions/1",
               "epoch": 1,
               "isdefault": true,
-              "createdat": "2026-12-30T14:55:15.812355153Z",
-              "modifiedat": "2026-12-30T14:55:15.812355153Z",
+              "createdat": "2026-12-31T12:32:08.661915948Z",
+              "modifiedat": "2026-12-31T12:32:08.661915948Z",
               "ancestorid": "1",
               "weburl": "https://gitlab.com"
             }
@@ -384,8 +384,8 @@
             "self": "#/categories/oci/registries/Google/meta",
             "xid": "/categories/oci/registries/Google/meta",
             "epoch": 1,
-            "createdat": "2026-12-30T14:55:15.819949724Z",
-            "modifiedat": "2026-12-30T14:55:15.819949724Z",
+            "createdat": "2026-12-31T12:32:08.67193105Z",
+            "modifiedat": "2026-12-31T12:32:08.67193105Z",
             "readonly": false,
 
             "defaultversionid": "1",
@@ -402,8 +402,8 @@
               "xid": "/categories/oci/registries/Google/versions/1",
               "epoch": 1,
               "isdefault": true,
-              "createdat": "2026-12-30T14:55:15.819949724Z",
-              "modifiedat": "2026-12-30T14:55:15.819949724Z",
+              "createdat": "2026-12-31T12:32:08.67193105Z",
+              "modifiedat": "2026-12-31T12:32:08.67193105Z",
               "ancestorid": "1",
               "weburl": "https://pkg.dev"
             }
@@ -421,8 +421,8 @@
             "self": "#/categories/oci/registries/IBM/meta",
             "xid": "/categories/oci/registries/IBM/meta",
             "epoch": 1,
-            "createdat": "2026-12-30T14:55:15.836478886Z",
-            "modifiedat": "2026-12-30T14:55:15.836478886Z",
+            "createdat": "2026-12-31T12:32:08.692144611Z",
+            "modifiedat": "2026-12-31T12:32:08.692144611Z",
             "readonly": false,
 
             "defaultversionid": "1",
@@ -439,8 +439,8 @@
               "xid": "/categories/oci/registries/IBM/versions/1",
               "epoch": 1,
               "isdefault": true,
-              "createdat": "2026-12-30T14:55:15.836478886Z",
-              "modifiedat": "2026-12-30T14:55:15.836478886Z",
+              "createdat": "2026-12-31T12:32:08.692144611Z",
+              "modifiedat": "2026-12-31T12:32:08.692144611Z",
               "ancestorid": "1",
               "weburl": "https://icr.io"
             }
@@ -458,8 +458,8 @@
             "self": "#/categories/oci/registries/Kubernetes/meta",
             "xid": "/categories/oci/registries/Kubernetes/meta",
             "epoch": 1,
-            "createdat": "2026-12-30T14:55:15.828477449Z",
-            "modifiedat": "2026-12-30T14:55:15.828477449Z",
+            "createdat": "2026-12-31T12:32:08.682486292Z",
+            "modifiedat": "2026-12-31T12:32:08.682486292Z",
             "readonly": false,
 
             "defaultversionid": "1",
@@ -476,8 +476,8 @@
               "xid": "/categories/oci/registries/Kubernetes/versions/1",
               "epoch": 1,
               "isdefault": true,
-              "createdat": "2026-12-30T14:55:15.828477449Z",
-              "modifiedat": "2026-12-30T14:55:15.828477449Z",
+              "createdat": "2026-12-31T12:32:08.682486292Z",
+              "modifiedat": "2026-12-31T12:32:08.682486292Z",
               "ancestorid": "1",
               "weburl": "https://registry.k8s.io"
             }
@@ -495,8 +495,8 @@
             "self": "#/categories/oci/registries/Microsoft/meta",
             "xid": "/categories/oci/registries/Microsoft/meta",
             "epoch": 1,
-            "createdat": "2026-12-30T14:55:15.796170488Z",
-            "modifiedat": "2026-12-30T14:55:15.796170488Z",
+            "createdat": "2026-12-31T12:32:08.642184047Z",
+            "modifiedat": "2026-12-31T12:32:08.642184047Z",
             "readonly": false,
 
             "defaultversionid": "1",
@@ -513,8 +513,8 @@
               "xid": "/categories/oci/registries/Microsoft/versions/1",
               "epoch": 1,
               "isdefault": true,
-              "createdat": "2026-12-30T14:55:15.796170488Z",
-              "modifiedat": "2026-12-30T14:55:15.796170488Z",
+              "createdat": "2026-12-31T12:32:08.642184047Z",
+              "modifiedat": "2026-12-31T12:32:08.642184047Z",
               "ancestorid": "1",
               "weburl": "https://mcr.microsoft.com"
             }
@@ -532,8 +532,8 @@
             "self": "#/categories/oci/registries/MicrosoftAzure/meta",
             "xid": "/categories/oci/registries/MicrosoftAzure/meta",
             "epoch": 1,
-            "createdat": "2026-12-30T14:55:15.78685671Z",
-            "modifiedat": "2026-12-30T14:55:15.78685671Z",
+            "createdat": "2026-12-31T12:32:08.631336635Z",
+            "modifiedat": "2026-12-31T12:32:08.631336635Z",
             "readonly": false,
 
             "defaultversionid": "1",
@@ -550,8 +550,8 @@
               "xid": "/categories/oci/registries/MicrosoftAzure/versions/1",
               "epoch": 1,
               "isdefault": true,
-              "createdat": "2026-12-30T14:55:15.78685671Z",
-              "modifiedat": "2026-12-30T14:55:15.78685671Z",
+              "createdat": "2026-12-31T12:32:08.631336635Z",
+              "modifiedat": "2026-12-31T12:32:08.631336635Z",
               "ancestorid": "1",
               "weburl": "https://azurecr.io"
             }
@@ -569,8 +569,8 @@
             "self": "#/categories/oci/registries/RedHat/meta",
             "xid": "/categories/oci/registries/RedHat/meta",
             "epoch": 1,
-            "createdat": "2026-12-30T14:55:15.843949211Z",
-            "modifiedat": "2026-12-30T14:55:15.843949211Z",
+            "createdat": "2026-12-31T12:32:08.702846878Z",
+            "modifiedat": "2026-12-31T12:32:08.702846878Z",
             "readonly": false,
 
             "defaultversionid": "1",
@@ -587,8 +587,8 @@
               "xid": "/categories/oci/registries/RedHat/versions/1",
               "epoch": 1,
               "isdefault": true,
-              "createdat": "2026-12-30T14:55:15.843949211Z",
-              "modifiedat": "2026-12-30T14:55:15.843949211Z",
+              "createdat": "2026-12-31T12:32:08.702846878Z",
+              "modifiedat": "2026-12-31T12:32:08.702846878Z",
               "ancestorid": "1",
               "weburl": "https://quay.io"
             }
